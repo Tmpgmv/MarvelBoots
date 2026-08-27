@@ -142,6 +142,13 @@ namespace MarvelBoots.AppModels
             return result;
         }
 
+        public string GetSizeRange()
+        {
+            List<double> sizes = this.ProductSize.Select(ps => ps.Size).ToList();
+
+            return String.Join(", ", sizes);
+        }
+
         // } STUD
     }
 }
