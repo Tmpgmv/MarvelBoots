@@ -18,5 +18,10 @@ namespace MarvelBoots.Services
         {
             throw new NotImplementedException();
         }
+
+        private static User GetCartOwner()
+        {
+            return UserSession.User;
+        }
     }
 }
