@@ -72,6 +72,11 @@ namespace MarvelBoots.AppForms
             }
 
             _products = tmpProducts.ToList();
+
+            // STUD Cортируем с учетом скидки.
+            _products = cheapFirstInput
+                ? _products.OrderBy(p => p.GetPrice()).ToList()
+                : _products.OrderByDescending(p => p.GetPrice()).ToList();
         }
 
         private void cheapFirst_CheckedChanged(object sender, EventArgs e)
