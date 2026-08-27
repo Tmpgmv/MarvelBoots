@@ -40,5 +40,26 @@ namespace MarvelBoots.AppModels
 
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<Order> Order { get; set; }
+
+
+        // STUD {
+
+        public bool IsManager()
+        {
+            return Role == "Менеджер";
+        }
+
+        public bool IsAdmin()
+        {
+            return Role == "Администратор";
+        }
+
+        internal bool IsClient()
+        {
+            return Role == "Авторизованный пользователь";
+        }
+
+        // } STUD
+
     }
 }
