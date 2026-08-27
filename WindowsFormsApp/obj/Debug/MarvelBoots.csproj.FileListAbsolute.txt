@@ -34,3 +34,4 @@ C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.exe
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.pdb
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.ParentForm.resources
+C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.LoginForm.resources

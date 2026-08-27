@@ -15,6 +15,8 @@ namespace MarvelBoots.AppForms
         public LoginForm()
         {
             InitializeComponent();
+            HideBackButton();
+            SetTitle("Вход");
         }
     }
 }
