@@ -22,5 +22,10 @@ namespace MarvelBoots.AppForms
         {
             Application.Exit();
         }
+
+        public void HideBackButton()
+        {
+            backButton.Visible = false;
+        }
     }
 }
