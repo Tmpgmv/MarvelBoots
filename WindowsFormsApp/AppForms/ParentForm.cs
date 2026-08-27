@@ -39,5 +39,19 @@ namespace MarvelBoots.AppForms
         {
             FormManager.GoBack(this);
         }
+
+        private void ParentForm_Load(object sender, EventArgs e)
+        {
+            ShowUser();
+        }
+
+        private void ShowUser()
+        {
+            if (UserSession.User != null)
+            {
+                fullNameLabel.Text = $"{UserSession.User}";
+                roleLabel.Text = UserSession.User.Role;
+            }
+        }
     }
 }

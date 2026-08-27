@@ -78,7 +78,7 @@
             // 
             // roleLabel
             // 
-            this.roleLabel.Location = new System.Drawing.Point(446, 33);
+            this.roleLabel.Location = new System.Drawing.Point(456, 33);
             this.roleLabel.Name = "roleLabel";
             this.roleLabel.Size = new System.Drawing.Size(236, 20);
             this.roleLabel.TabIndex = 4;
@@ -137,6 +137,7 @@
             this.Name = "ParentForm";
             this.Text = "ParentForm";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.ParentForm_FormClosed);
+            this.Load += new System.EventHandler(this.ParentForm_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
             this.splitContainer1.Panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).EndInit();
