@@ -85,6 +85,35 @@ namespace MarvelBoots.AppModels
 
         }
 
+
+        /// <summary>
+        /// STUD
+        /// 
+        /// Количество: «много», если более пяти единиц товарных 
+        /// позиций и «мало», если менее или равно пяти.
+        /// 
+        /// </summary>
+        /// 
+        /// <returns>String</returns>
+        public string GetStock()
+        {
+            int stock = ProductSize.Sum(p => p.Stock);
+
+            string result = "";
+
+            if (stock > 5)
+            {
+                result = "Много";
+            }
+            else
+            {
+                result = "Мало";
+            }
+
+            return result;
+
+        }
+
         // } STUD
     }
 }
