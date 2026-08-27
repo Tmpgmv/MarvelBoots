@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MarvelBoots.Services;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -32,6 +33,11 @@ namespace MarvelBoots.AppForms
         {
             this.Text = "\"Чудо Обувь\": " + title;
             this.titleLabel.Text = title;
+        }
+
+        private void backButton_Click(object sender, EventArgs e)
+        {
+            FormManager.GoBack(this);
         }
     }
 }

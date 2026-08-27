@@ -30,11 +30,11 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ParentForm));
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
-            this.titleLabel = new System.Windows.Forms.Label();
-            this.backButton = new System.Windows.Forms.Button();
-            this.fullNameLabel = new System.Windows.Forms.Label();
-            this.roleLabel = new System.Windows.Forms.Label();
             this.cartPictureBox = new System.Windows.Forms.PictureBox();
+            this.roleLabel = new System.Windows.Forms.Label();
+            this.fullNameLabel = new System.Windows.Forms.Label();
+            this.backButton = new System.Windows.Forms.Button();
+            this.titleLabel = new System.Windows.Forms.Label();
             this.logoPictureBox = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
@@ -64,15 +64,33 @@
             this.splitContainer1.SplitterDistance = 90;
             this.splitContainer1.TabIndex = 0;
             // 
-            // titleLabel
+            // cartPictureBox
             // 
-            this.titleLabel.AutoSize = true;
-            this.titleLabel.Font = new System.Drawing.Font("Calibri", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.titleLabel.Location = new System.Drawing.Point(82, 20);
-            this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(36, 13);
-            this.titleLabel.TabIndex = 1;
-            this.titleLabel.Text = "label1";
+            this.cartPictureBox.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.cartPictureBox.Image = global::MarvelBoots.Properties.Resources.cart;
+            this.cartPictureBox.Location = new System.Drawing.Point(748, 52);
+            this.cartPictureBox.Name = "cartPictureBox";
+            this.cartPictureBox.Size = new System.Drawing.Size(30, 30);
+            this.cartPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.cartPictureBox.TabIndex = 5;
+            this.cartPictureBox.TabStop = false;
+            this.cartPictureBox.Visible = false;
+            // 
+            // roleLabel
+            // 
+            this.roleLabel.Location = new System.Drawing.Point(446, 33);
+            this.roleLabel.Name = "roleLabel";
+            this.roleLabel.Size = new System.Drawing.Size(236, 20);
+            this.roleLabel.TabIndex = 4;
+            this.roleLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // fullNameLabel
+            // 
+            this.fullNameLabel.Location = new System.Drawing.Point(458, 13);
+            this.fullNameLabel.Name = "fullNameLabel";
+            this.fullNameLabel.Size = new System.Drawing.Size(236, 20);
+            this.fullNameLabel.TabIndex = 3;
+            this.fullNameLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
             // backButton
             // 
@@ -85,34 +103,17 @@
             this.backButton.TabIndex = 2;
             this.backButton.Text = "Назад";
             this.backButton.UseVisualStyleBackColor = false;
+            this.backButton.Click += new System.EventHandler(this.backButton_Click);
             // 
-            // fullNameLabel
+            // titleLabel
             // 
-            this.fullNameLabel.Location = new System.Drawing.Point(458, 13);
-            this.fullNameLabel.Name = "fullNameLabel";
-            this.fullNameLabel.Size = new System.Drawing.Size(236, 20);
-            this.fullNameLabel.TabIndex = 3;
-            this.fullNameLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // roleLabel
-            // 
-            this.roleLabel.Location = new System.Drawing.Point(446, 33);
-            this.roleLabel.Name = "roleLabel";
-            this.roleLabel.Size = new System.Drawing.Size(236, 20);
-            this.roleLabel.TabIndex = 4;
-            this.roleLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // cartPictureBox
-            // 
-            this.cartPictureBox.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cartPictureBox.Image = global::MarvelBoots.Properties.Resources.cart;
-            this.cartPictureBox.Location = new System.Drawing.Point(748, 52);
-            this.cartPictureBox.Name = "cartPictureBox";
-            this.cartPictureBox.Size = new System.Drawing.Size(30, 30);
-            this.cartPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.cartPictureBox.TabIndex = 5;
-            this.cartPictureBox.TabStop = false;
-            this.cartPictureBox.Visible = false;
+            this.titleLabel.AutoSize = true;
+            this.titleLabel.Font = new System.Drawing.Font("Calibri", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.titleLabel.Location = new System.Drawing.Point(82, 20);
+            this.titleLabel.Name = "titleLabel";
+            this.titleLabel.Size = new System.Drawing.Size(36, 13);
+            this.titleLabel.TabIndex = 1;
+            this.titleLabel.Text = "label1";
             // 
             // logoPictureBox
             // 
