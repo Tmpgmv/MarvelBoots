@@ -24,8 +24,14 @@ namespace MarvelBoots.AppForms
 
         private void ProductListForm_Load(object sender, EventArgs e)
         {
+            ClearProducts();
             SelectProducts();
             ShowProducts();
+        }
+
+        private void ClearProducts()
+        {
+            flowLayoutPanel1.Controls.Clear();
         }
 
         private void ShowProducts()
