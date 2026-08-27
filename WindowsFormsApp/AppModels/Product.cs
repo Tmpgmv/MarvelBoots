@@ -5,7 +5,9 @@ namespace MarvelBoots.AppModels
     using System.ComponentModel.DataAnnotations;
     using System.ComponentModel.DataAnnotations.Schema;
     using System.Data.Entity.Spatial;
+    using System.Drawing;
     using System.Linq;
+    using System.Windows.Forms;
     using WindowsFormsApp;
 
     [Table("Product")]
@@ -111,6 +113,17 @@ namespace MarvelBoots.AppModels
             }
 
             return result;
+
+        }
+
+        public Image GetImage()
+        {
+            String imgPath = System.IO.Path.Combine(Application.StartupPath, "img", Photo);
+
+
+            Image img = Image.FromFile(imgPath);
+
+            return img;
 
         }
 
