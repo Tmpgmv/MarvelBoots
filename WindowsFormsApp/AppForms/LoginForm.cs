@@ -22,7 +22,15 @@ namespace MarvelBoots.AppForms
 
         private void loginButton_Click(object sender, EventArgs e)
         {
-            FormManager.NavigateTo(new ProductListForm(), this);
+            try
+            {
+                AuthManager.Login(usernameTextBox.Text);
+                FormManager.NavigateTo(new ProductListForm(), this);
+            }
+            catch (InvalidOperationException ex)
+            {
+                MessageBox.Show("Имя пользователя неверно.", "Имя пользователя неверно.", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void guestButton_Click(object sender, EventArgs e)
