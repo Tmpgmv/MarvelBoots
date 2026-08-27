@@ -25,6 +25,17 @@ namespace MarvelBoots.AppForms
         {
             SelectData();
             ShowInfo();
+            FillSizeComboBox();
+        }
+
+        private void FillSizeComboBox()
+        {
+            List<ProductSize> sizes = Program.context.ProductSize
+                .Where(p => p.ProductId == _product.IdProduct && p.Stock > 0)
+                .OrderBy(p => p.Size)
+                .ToList();
+
+            sizeComboBox.DataSource = sizes;
         }
 
         private void ShowInfo()
