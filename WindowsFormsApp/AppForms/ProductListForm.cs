@@ -49,6 +49,11 @@ namespace MarvelBoots.AppForms
 
         private void SelectProducts()
         {
+
+            string searchInput = searchTextBox.Text.Trim();
+            bool cheapFirstInput = cheapFirst.Checked;
+            string categoryInput = (string)categoryComboBox.SelectedItem;
+
             _products = Program.context.ProductSize.
                 Where(p => p.Stock > 0).
                 Select(p => p.Product).
