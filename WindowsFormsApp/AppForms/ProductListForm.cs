@@ -54,5 +54,25 @@ namespace MarvelBoots.AppForms
                 Select(p => p.Product).
                 Distinct().ToList();
         }
+
+        private void cheapFirst_CheckedChanged(object sender, EventArgs e)
+        {
+            RefreshList();
+        }
+
+        private void expensiveFirst_CheckedChanged(object sender, EventArgs e)
+        {
+            RefreshList();
+        }
+
+        private void categoryComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            RefreshList();
+        }
+
+        private void searchTextBox_TextChanged(object sender, EventArgs e)
+        {
+            RefreshList();
+        }
     }
 }

@@ -85,6 +85,7 @@
             this.searchTextBox.Name = "searchTextBox";
             this.searchTextBox.Size = new System.Drawing.Size(100, 21);
             this.searchTextBox.TabIndex = 4;
+            this.searchTextBox.TextChanged += new System.EventHandler(this.searchTextBox_TextChanged);
             // 
             // label2
             // 
@@ -108,6 +109,7 @@
             this.categoryComboBox.Name = "categoryComboBox";
             this.categoryComboBox.Size = new System.Drawing.Size(121, 21);
             this.categoryComboBox.TabIndex = 2;
+            this.categoryComboBox.SelectedIndexChanged += new System.EventHandler(this.categoryComboBox_SelectedIndexChanged);
             // 
             // label1
             // 
@@ -138,6 +140,7 @@
             this.expensiveFirst.TabIndex = 1;
             this.expensiveFirst.Text = "Больше";
             this.expensiveFirst.UseVisualStyleBackColor = true;
+            this.expensiveFirst.CheckedChanged += new System.EventHandler(this.expensiveFirst_CheckedChanged);
             // 
             // cheapFirst
             // 
@@ -150,6 +153,7 @@
             this.cheapFirst.TabStop = true;
             this.cheapFirst.Text = "Меньше";
             this.cheapFirst.UseVisualStyleBackColor = true;
+            this.cheapFirst.CheckedChanged += new System.EventHandler(this.cheapFirst_CheckedChanged);
             // 
             // flowLayoutPanel1
             // 
