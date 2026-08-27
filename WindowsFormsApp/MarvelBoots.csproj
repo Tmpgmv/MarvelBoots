@@ -91,7 +91,9 @@
     <Compile Include="AppForms\ParentForm.Designer.cs">
       <DependentUpon>ParentForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="AppForms\ProductDetailForm.cs" />
+    <Compile Include="AppForms\ProductDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="AppForms\ProductDetailForm.Designer.cs">
       <DependentUpon>ProductDetailForm.cs</DependentUpon>
     </Compile>

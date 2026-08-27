@@ -50,6 +50,7 @@
             this.photoPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.photoPictureBox.TabIndex = 0;
             this.photoPictureBox.TabStop = false;
+            this.photoPictureBox.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // panel1
             // 
@@ -59,6 +60,7 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(100, 100);
             this.panel1.TabIndex = 1;
+            this.panel1.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // idLabel
             // 
@@ -69,6 +71,7 @@
             this.idLabel.TabIndex = 3;
             this.idLabel.Text = "label1";
             this.idLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.idLabel.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // priceLabel
             // 
@@ -79,6 +82,7 @@
             this.priceLabel.TabIndex = 1;
             this.priceLabel.Text = "label1";
             this.priceLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.priceLabel.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // panel2
             // 
@@ -90,6 +94,7 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(460, 100);
             this.panel2.TabIndex = 2;
+            this.panel2.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // compositionLabel
             // 
@@ -99,6 +104,7 @@
             this.compositionLabel.Size = new System.Drawing.Size(460, 47);
             this.compositionLabel.TabIndex = 3;
             this.compositionLabel.Text = "label1";
+            this.compositionLabel.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // stockLabel
             // 
@@ -108,6 +114,7 @@
             this.stockLabel.Size = new System.Drawing.Size(35, 13);
             this.stockLabel.TabIndex = 2;
             this.stockLabel.Text = "label1";
+            this.stockLabel.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // categoryLabel
             // 
@@ -117,6 +124,7 @@
             this.categoryLabel.Size = new System.Drawing.Size(35, 13);
             this.categoryLabel.TabIndex = 1;
             this.categoryLabel.Text = "label1";
+            this.categoryLabel.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // manufacturerNameLabel
             // 
@@ -127,6 +135,7 @@
             this.manufacturerNameLabel.TabIndex = 0;
             this.manufacturerNameLabel.Text = "label1";
             this.manufacturerNameLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.manufacturerNameLabel.Click += new System.EventHandler(this.ProductUserControl_Click);
             // 
             // ProductUserControl
             // 
@@ -140,6 +149,7 @@
             this.Margin = new System.Windows.Forms.Padding(20, 0, 20, 20);
             this.Name = "ProductUserControl";
             this.Size = new System.Drawing.Size(738, 138);
+            this.Click += new System.EventHandler(this.ProductUserControl_Click);
             ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

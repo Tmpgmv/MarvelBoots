@@ -1,5 +1,7 @@
 ﻿using MarvelBoots.AppConstants;
+using MarvelBoots.AppForms;
 using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -40,6 +42,16 @@ namespace MarvelBoots.AppControls
             priceLabel.Text = $"Цена:\n {_product.GetPrice()} руб.";
             idLabel.Text = $"Id: {_product.IdProduct}";
             photoPictureBox.Image = _product.GetImage();
+        }
+
+        private void ProductUserControl_Click(object sender, EventArgs e)
+        {
+            ProductListForm currentForm = (ProductListForm)this.Parent.Parent.Parent.Parent;
+
+            var whereTo = new ProductDetailForm();
+            whereTo.EntityId = _product.IdProduct;
+
+            FormManager.NavigateTo(whereTo, currentForm);
         }
     }
 }
