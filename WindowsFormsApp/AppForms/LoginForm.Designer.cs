@@ -71,6 +71,7 @@
             this.guestButton.TabIndex = 4;
             this.guestButton.Text = "Гость";
             this.guestButton.UseVisualStyleBackColor = false;
+            this.guestButton.Click += new System.EventHandler(this.guestButton_Click);
             // 
             // label1
             // 

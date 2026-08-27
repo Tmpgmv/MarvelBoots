@@ -24,5 +24,11 @@ namespace MarvelBoots.AppForms
         {
             FormManager.NavigateTo(new ProductListForm(), this);
         }
+
+        private void guestButton_Click(object sender, EventArgs e)
+        {
+            AuthManager.Login("g");
+            FormManager.NavigateTo(new ProductListForm(), this);
+        }
     }
 }
