@@ -28,7 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.photoPictureBox = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).BeginInit();
             this.SuspendLayout();
+            // 
+            // photoPictureBox
+            // 
+            this.photoPictureBox.Location = new System.Drawing.Point(20, 20);
+            this.photoPictureBox.Name = "photoPictureBox";
+            this.photoPictureBox.Size = new System.Drawing.Size(100, 100);
+            this.photoPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.photoPictureBox.TabIndex = 0;
+            this.photoPictureBox.TabStop = false;
             // 
             // ProductUserControl
             // 
@@ -36,13 +47,17 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.Controls.Add(this.photoPictureBox);
             this.Margin = new System.Windows.Forms.Padding(20, 0, 20, 20);
             this.Name = "ProductUserControl";
             this.Size = new System.Drawing.Size(738, 138);
+            ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
+
+        private System.Windows.Forms.PictureBox photoPictureBox;
     }
 }
