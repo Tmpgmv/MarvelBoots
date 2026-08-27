@@ -66,6 +66,11 @@ namespace MarvelBoots.AppForms
                 );
             }
 
+            if (categoryInput != null && categoryInput != "Все категории")
+            {
+                tmpProducts = tmpProducts.Where(p => p.Category == categoryInput);
+            }
+
             _products = tmpProducts.ToList();
         }
 
