@@ -21,5 +21,14 @@ namespace MarvelBoots.AppModels
         public int InitialStock { get; set; }
 
         public virtual Product Product { get; set; }
+
+        // STUD {
+
+        public override string ToString()
+        {
+            return $"Размер: {Size}, остаток: {Stock}";
+        }
+
+        // } STUD
     }
 }
