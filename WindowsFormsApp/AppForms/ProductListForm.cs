@@ -54,10 +54,9 @@ namespace MarvelBoots.AppForms
             bool cheapFirstInput = cheapFirst.Checked;
             string categoryInput = (string)categoryComboBox.SelectedItem;
 
-            _products = Program.context.ProductSize.
-                Where(p => p.Stock > 0).
-                Select(p => p.Product).
-                Distinct().ToList();
+            IQueryable<Product> tmpProducts = Program.context.ProductSize.Where(p => p.Stock > 0).
+                Select(p => p.Product).Distinct();
+            _products = tmpProducts.ToList();
         }
 
         private void cheapFirst_CheckedChanged(object sender, EventArgs e)
