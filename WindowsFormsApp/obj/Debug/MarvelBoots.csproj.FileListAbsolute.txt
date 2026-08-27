@@ -36,3 +36,4 @@ C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.ParentForm.resources
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.LoginForm.resources
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.ProductListForm.resources
