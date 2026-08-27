@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.Entity;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -56,6 +57,15 @@ namespace MarvelBoots.AppForms
 
             IQueryable<Product> tmpProducts = Program.context.ProductSize.Where(p => p.Stock > 0).
                 Select(p => p.Product).Distinct();
+
+
+            if (!String.IsNullOrEmpty(searchInput))
+            {
+                tmpProducts = tmpProducts.Where(obj => DbFunctions.Like(obj.ProductName, "%" + searchInput + "%")
+                || DbFunctions.Like(obj.Description, "%" + searchInput + "%")
+                );
+            }
+
             _products = tmpProducts.ToList();
         }
 
