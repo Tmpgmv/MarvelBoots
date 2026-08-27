@@ -127,6 +127,21 @@ namespace MarvelBoots.AppModels
 
         }
 
+        /// <summary>
+        /// STUD
+        /// 
+        /// Критически мало товара, если 
+        /// доступное для заказа количество которых меньше или равно трем.
+        /// 
+        /// </summary>
+        /// <returns>Bool</returns>
+        public bool IsRunningLow()
+        {
+            int stock = ProductSize.Sum(p => p.Stock);
+            bool result = stock <= 3;
+            return result;
+        }
+
         // } STUD
     }
 }
