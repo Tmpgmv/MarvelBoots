@@ -41,12 +41,20 @@
             this.stockLabel = new System.Windows.Forms.Label();
             this.categoryLabel = new System.Windows.Forms.Label();
             this.manufacturerNameLabel = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.amountLabel = new System.Windows.Forms.Label();
+            this.sizeComboBox = new System.Windows.Forms.ComboBox();
+            this.amountNumericUpDown = new System.Windows.Forms.NumericUpDown();
+            this.toCartButton = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel2.SuspendLayout();
             this.splitContainer1.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).BeginInit();
             this.panel2.SuspendLayout();
+            this.panel3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.amountNumericUpDown)).BeginInit();
             this.SuspendLayout();
             // 
             // splitContainer1
@@ -54,6 +62,7 @@
             // 
             // splitContainer1.Panel2
             // 
+            this.splitContainer1.Panel2.Controls.Add(this.panel3);
             this.splitContainer1.Panel2.Controls.Add(this.panel1);
             this.splitContainer1.Panel2.Controls.Add(this.photoPictureBox);
             this.splitContainer1.Panel2.Controls.Add(this.panel2);
@@ -183,6 +192,75 @@
             this.manufacturerNameLabel.TabIndex = 0;
             this.manufacturerNameLabel.Text = "label1";
             // 
+            // panel3
+            // 
+            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
+            this.panel3.Controls.Add(this.toCartButton);
+            this.panel3.Controls.Add(this.amountNumericUpDown);
+            this.panel3.Controls.Add(this.sizeComboBox);
+            this.panel3.Controls.Add(this.amountLabel);
+            this.panel3.Controls.Add(this.label1);
+            this.panel3.Location = new System.Drawing.Point(20, 276);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(757, 57);
+            this.panel3.TabIndex = 6;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(20, 19);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(43, 13);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Размер";
+            // 
+            // amountLabel
+            // 
+            this.amountLabel.AutoSize = true;
+            this.amountLabel.Location = new System.Drawing.Point(357, 22);
+            this.amountLabel.Name = "amountLabel";
+            this.amountLabel.Size = new System.Drawing.Size(62, 13);
+            this.amountLabel.TabIndex = 1;
+            this.amountLabel.Text = "Количество";
+            // 
+            // sizeComboBox
+            // 
+            this.sizeComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.sizeComboBox.FormattingEnabled = true;
+            this.sizeComboBox.Location = new System.Drawing.Point(69, 16);
+            this.sizeComboBox.Name = "sizeComboBox";
+            this.sizeComboBox.Size = new System.Drawing.Size(267, 21);
+            this.sizeComboBox.TabIndex = 2;
+            // 
+            // amountNumericUpDown
+            // 
+            this.amountNumericUpDown.Location = new System.Drawing.Point(426, 19);
+            this.amountNumericUpDown.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.amountNumericUpDown.Name = "amountNumericUpDown";
+            this.amountNumericUpDown.Size = new System.Drawing.Size(120, 21);
+            this.amountNumericUpDown.TabIndex = 3;
+            this.amountNumericUpDown.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            // 
+            // toCartButton
+            // 
+            this.toCartButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(178)))), ((int)(((byte)(175)))));
+            this.toCartButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.toCartButton.Location = new System.Drawing.Point(582, 17);
+            this.toCartButton.Margin = new System.Windows.Forms.Padding(20);
+            this.toCartButton.Name = "toCartButton";
+            this.toCartButton.Size = new System.Drawing.Size(155, 23);
+            this.toCartButton.TabIndex = 4;
+            this.toCartButton.Text = "В корзину";
+            this.toCartButton.UseVisualStyleBackColor = false;
+            // 
             // ProductDetailForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -199,6 +277,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).EndInit();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.amountNumericUpDown)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -218,5 +299,11 @@
         private System.Windows.Forms.Label sizeRangeLabel;
         private System.Windows.Forms.Label subсategoryLabel;
         private System.Windows.Forms.Label descriptionLabel;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label amountLabel;
+        private System.Windows.Forms.NumericUpDown amountNumericUpDown;
+        private System.Windows.Forms.ComboBox sizeComboBox;
+        private System.Windows.Forms.Button toCartButton;
     }
 }
