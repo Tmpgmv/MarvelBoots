@@ -42,11 +42,11 @@
             this.categoryLabel = new System.Windows.Forms.Label();
             this.manufacturerNameLabel = new System.Windows.Forms.Label();
             this.panel3 = new System.Windows.Forms.Panel();
-            this.label1 = new System.Windows.Forms.Label();
-            this.amountLabel = new System.Windows.Forms.Label();
-            this.sizeComboBox = new System.Windows.Forms.ComboBox();
-            this.amountNumericUpDown = new System.Windows.Forms.NumericUpDown();
             this.toCartButton = new System.Windows.Forms.Button();
+            this.amountNumericUpDown = new System.Windows.Forms.NumericUpDown();
+            this.sizeComboBox = new System.Windows.Forms.ComboBox();
+            this.amountLabel = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel2.SuspendLayout();
             this.splitContainer1.SuspendLayout();
@@ -205,32 +205,18 @@
             this.panel3.Size = new System.Drawing.Size(757, 57);
             this.panel3.TabIndex = 6;
             // 
-            // label1
+            // toCartButton
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(20, 19);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(43, 13);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Размер";
-            // 
-            // amountLabel
-            // 
-            this.amountLabel.AutoSize = true;
-            this.amountLabel.Location = new System.Drawing.Point(357, 22);
-            this.amountLabel.Name = "amountLabel";
-            this.amountLabel.Size = new System.Drawing.Size(62, 13);
-            this.amountLabel.TabIndex = 1;
-            this.amountLabel.Text = "Количество";
-            // 
-            // sizeComboBox
-            // 
-            this.sizeComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.sizeComboBox.FormattingEnabled = true;
-            this.sizeComboBox.Location = new System.Drawing.Point(69, 16);
-            this.sizeComboBox.Name = "sizeComboBox";
-            this.sizeComboBox.Size = new System.Drawing.Size(267, 21);
-            this.sizeComboBox.TabIndex = 2;
+            this.toCartButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(178)))), ((int)(((byte)(175)))));
+            this.toCartButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.toCartButton.Location = new System.Drawing.Point(582, 17);
+            this.toCartButton.Margin = new System.Windows.Forms.Padding(20);
+            this.toCartButton.Name = "toCartButton";
+            this.toCartButton.Size = new System.Drawing.Size(155, 23);
+            this.toCartButton.TabIndex = 4;
+            this.toCartButton.Text = "В корзину";
+            this.toCartButton.UseVisualStyleBackColor = false;
+            this.toCartButton.Click += new System.EventHandler(this.toCartButton_Click);
             // 
             // amountNumericUpDown
             // 
@@ -249,17 +235,32 @@
             0,
             0});
             // 
-            // toCartButton
+            // sizeComboBox
             // 
-            this.toCartButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(178)))), ((int)(((byte)(175)))));
-            this.toCartButton.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.toCartButton.Location = new System.Drawing.Point(582, 17);
-            this.toCartButton.Margin = new System.Windows.Forms.Padding(20);
-            this.toCartButton.Name = "toCartButton";
-            this.toCartButton.Size = new System.Drawing.Size(155, 23);
-            this.toCartButton.TabIndex = 4;
-            this.toCartButton.Text = "В корзину";
-            this.toCartButton.UseVisualStyleBackColor = false;
+            this.sizeComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.sizeComboBox.FormattingEnabled = true;
+            this.sizeComboBox.Location = new System.Drawing.Point(69, 16);
+            this.sizeComboBox.Name = "sizeComboBox";
+            this.sizeComboBox.Size = new System.Drawing.Size(267, 21);
+            this.sizeComboBox.TabIndex = 2;
+            // 
+            // amountLabel
+            // 
+            this.amountLabel.AutoSize = true;
+            this.amountLabel.Location = new System.Drawing.Point(357, 22);
+            this.amountLabel.Name = "amountLabel";
+            this.amountLabel.Size = new System.Drawing.Size(62, 13);
+            this.amountLabel.TabIndex = 1;
+            this.amountLabel.Text = "Количество";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(20, 19);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(43, 13);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Размер";
             // 
             // ProductDetailForm
             // 

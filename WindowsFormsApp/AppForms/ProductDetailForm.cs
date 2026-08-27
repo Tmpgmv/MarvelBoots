@@ -1,7 +1,9 @@
 ﻿using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 using System.Data;
 using System.Drawing;
 using System.Linq;
@@ -56,6 +58,43 @@ namespace MarvelBoots.AppForms
         private void SelectData()
         {
             _product = Program.context.Product.Find(EntityId);
+        }
+
+        private void toCartButton_Click(object sender, EventArgs e)
+        {
+            // STUD С формы получить данные (товар, размер, количество).
+            double size = ((ProductSize)sizeComboBox.SelectedItem).Size;
+            int amount = (int)amountNumericUpDown.Value;
+
+            // STUD Получить корзину (заказ в статусе корзина).
+            Order cart = OrderManager.GetOrCreateCart();
+
+
+            try
+            {
+                // STUD Валидация(вдруг нехватка товара данного размера)
+                StockValidator.NonNegative(_product.IdProduct, size, amount);
+
+                // STUD Добавить товары к заказу.
+                OrderManager.CreateOrUpdateOrderProduct(_product,
+                                    size,
+                                    amount);
+
+            }
+            catch (ValidationException ex)
+            {
+                MessageBox.Show(ex.Message, ex.Message, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            // STUD Сообщить пользователю.
+            MessageBox.Show("Товар добавлен в корзину",
+                "Товар добавлен в корзину",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
+
+            // STUD Переадресовать в каталог.
+            FormManager.NavigateTo(new ProductListForm(), this);
         }
     }
 }
