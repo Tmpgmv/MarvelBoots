@@ -29,6 +29,7 @@ namespace MarvelBoots.AppControls
             compositionLabel.Text = $"Состав: {_product.Сomposition}";
             priceLabel.Text = $"Цена:\n {_product.GetPrice()} руб.";
             idLabel.Text = $"Id: {_product.IdProduct}";
+            photoPictureBox.Image = _product.GetImage();
         }
     }
 }
