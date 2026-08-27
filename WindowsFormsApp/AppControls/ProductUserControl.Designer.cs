@@ -30,13 +30,13 @@
         {
             this.photoPictureBox = new System.Windows.Forms.PictureBox();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.manufacturerNameLabel = new System.Windows.Forms.Label();
-            this.categoryLabel = new System.Windows.Forms.Label();
-            this.stockLabel = new System.Windows.Forms.Label();
-            this.compositionLabel = new System.Windows.Forms.Label();
+            this.idLabel = new System.Windows.Forms.Label();
             this.priceLabel = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.compositionLabel = new System.Windows.Forms.Label();
+            this.stockLabel = new System.Windows.Forms.Label();
+            this.categoryLabel = new System.Windows.Forms.Label();
+            this.manufacturerNameLabel = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -53,12 +53,32 @@
             // 
             // panel1
             // 
-            this.panel1.Controls.Add(this.label1);
+            this.panel1.Controls.Add(this.idLabel);
             this.panel1.Controls.Add(this.priceLabel);
             this.panel1.Location = new System.Drawing.Point(617, 20);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(100, 100);
             this.panel1.TabIndex = 1;
+            // 
+            // idLabel
+            // 
+            this.idLabel.AutoSize = true;
+            this.idLabel.Location = new System.Drawing.Point(65, 87);
+            this.idLabel.Name = "idLabel";
+            this.idLabel.Size = new System.Drawing.Size(35, 13);
+            this.idLabel.TabIndex = 3;
+            this.idLabel.Text = "label1";
+            this.idLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // priceLabel
+            // 
+            this.priceLabel.Dock = System.Windows.Forms.DockStyle.Top;
+            this.priceLabel.Location = new System.Drawing.Point(0, 0);
+            this.priceLabel.Name = "priceLabel";
+            this.priceLabel.Size = new System.Drawing.Size(100, 40);
+            this.priceLabel.TabIndex = 1;
+            this.priceLabel.Text = "label1";
+            this.priceLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // panel2
             // 
@@ -71,24 +91,14 @@
             this.panel2.Size = new System.Drawing.Size(460, 100);
             this.panel2.TabIndex = 2;
             // 
-            // manufacturerNameLabel
+            // compositionLabel
             // 
-            this.manufacturerNameLabel.Dock = System.Windows.Forms.DockStyle.Top;
-            this.manufacturerNameLabel.Location = new System.Drawing.Point(0, 0);
-            this.manufacturerNameLabel.Name = "manufacturerNameLabel";
-            this.manufacturerNameLabel.Size = new System.Drawing.Size(460, 23);
-            this.manufacturerNameLabel.TabIndex = 0;
-            this.manufacturerNameLabel.Text = "label1";
-            this.manufacturerNameLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // categoryLabel
-            // 
-            this.categoryLabel.AutoSize = true;
-            this.categoryLabel.Location = new System.Drawing.Point(0, 27);
-            this.categoryLabel.Name = "categoryLabel";
-            this.categoryLabel.Size = new System.Drawing.Size(35, 13);
-            this.categoryLabel.TabIndex = 1;
-            this.categoryLabel.Text = "label1";
+            this.compositionLabel.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.compositionLabel.Location = new System.Drawing.Point(0, 53);
+            this.compositionLabel.Name = "compositionLabel";
+            this.compositionLabel.Size = new System.Drawing.Size(460, 47);
+            this.compositionLabel.TabIndex = 3;
+            this.compositionLabel.Text = "label1";
             // 
             // stockLabel
             // 
@@ -99,34 +109,24 @@
             this.stockLabel.TabIndex = 2;
             this.stockLabel.Text = "label1";
             // 
-            // compositionLabel
+            // categoryLabel
             // 
-            this.compositionLabel.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.compositionLabel.Location = new System.Drawing.Point(0, 53);
-            this.compositionLabel.Name = "compositionLabel";
-            this.compositionLabel.Size = new System.Drawing.Size(460, 47);
-            this.compositionLabel.TabIndex = 3;
-            this.compositionLabel.Text = "label1";
+            this.categoryLabel.AutoSize = true;
+            this.categoryLabel.Location = new System.Drawing.Point(0, 27);
+            this.categoryLabel.Name = "categoryLabel";
+            this.categoryLabel.Size = new System.Drawing.Size(35, 13);
+            this.categoryLabel.TabIndex = 1;
+            this.categoryLabel.Text = "label1";
             // 
-            // priceLabel
+            // manufacturerNameLabel
             // 
-            this.priceLabel.Dock = System.Windows.Forms.DockStyle.Top;
-            this.priceLabel.Location = new System.Drawing.Point(0, 0);
-            this.priceLabel.Name = "priceLabel";
-            this.priceLabel.Size = new System.Drawing.Size(100, 40);
-            this.priceLabel.TabIndex = 1;
-            this.priceLabel.Text = "label1";
-            this.priceLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(65, 87);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(35, 13);
-            this.label1.TabIndex = 3;
-            this.label1.Text = "label1";
-            this.label1.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.manufacturerNameLabel.Dock = System.Windows.Forms.DockStyle.Top;
+            this.manufacturerNameLabel.Location = new System.Drawing.Point(0, 0);
+            this.manufacturerNameLabel.Name = "manufacturerNameLabel";
+            this.manufacturerNameLabel.Size = new System.Drawing.Size(460, 23);
+            this.manufacturerNameLabel.TabIndex = 0;
+            this.manufacturerNameLabel.Text = "label1";
+            this.manufacturerNameLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // ProductUserControl
             // 
@@ -159,6 +159,6 @@
         private System.Windows.Forms.Label stockLabel;
         private System.Windows.Forms.Label compositionLabel;
         private System.Windows.Forms.Label priceLabel;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label idLabel;
     }
 }
