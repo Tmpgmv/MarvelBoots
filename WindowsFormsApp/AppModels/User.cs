@@ -59,6 +59,11 @@ namespace MarvelBoots.AppModels
             return Role == "Авторизованный пользователь";
         }
 
+        public override string ToString()
+        {
+            return $"{LastName} {FirstName} {PatronymicName}";
+        }
+
         // } STUD
 
     }
