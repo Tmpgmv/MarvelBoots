@@ -91,9 +91,17 @@
       <DependentUpon>ProductListForm.cs</DependentUpon>
     </Compile>
     <Compile Include="AppModels\ContextDb.cs" />
+    <Compile Include="AppModels\Manufacturer.cs" />
+    <Compile Include="AppModels\Order.cs" />
+    <Compile Include="AppModels\OrderProduct.cs" />
+    <Compile Include="AppModels\Product.cs" />
+    <Compile Include="AppModels\ProductSize.cs" />
+    <Compile Include="AppModels\sysdiagrams.cs" />
+    <Compile Include="AppModels\User.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Services\FormManager.cs" />
+    <Compile Include="Services\UserSession.cs" />
     <EmbeddedResource Include="AppForms\LoginForm.resx">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
