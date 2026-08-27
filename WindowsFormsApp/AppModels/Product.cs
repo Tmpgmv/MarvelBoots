@@ -5,6 +5,8 @@ namespace MarvelBoots.AppModels
     using System.ComponentModel.DataAnnotations;
     using System.ComponentModel.DataAnnotations.Schema;
     using System.Data.Entity.Spatial;
+    using System.Linq;
+    using WindowsFormsApp;
 
     [Table("Product")]
     public partial class Product
@@ -52,5 +54,37 @@ namespace MarvelBoots.AppModels
 
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<ProductSize> ProductSize { get; set; }
+
+        // STUD {
+
+        /// <summary>
+        /// STUD
+        /// 
+        /// Рассчитать цену товара (рубли) с учетом скидки: 25% на товары, на
+        /// которые не было заказов в апреле текущего года.
+        /// 
+        /// </summary>
+        /// <returns>Decimal</returns>
+        public Decimal GetPrice()
+        {
+
+            int currentYear = DateTime.Now.Year;
+
+            bool hasSales = Program.context.OrderProduct.Count(op => op.ProductId == this.IdProduct &&
+                           op.Order.Date.Year == currentYear &&
+                           op.Order.Date.Month == 4) > 0; // STUD Апрель.
+
+            Decimal result = ProductPrice;
+
+            if (!hasSales)
+            {
+                result = Math.Round(ProductPrice * 0.75m, 2); // STUD Скидка 25 %.
+            }
+
+            return result;
+
+        }
+
+        // } STUD
     }
 }
