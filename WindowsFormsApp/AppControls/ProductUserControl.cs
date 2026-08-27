@@ -18,6 +18,17 @@ namespace MarvelBoots.AppControls
         {
             _product = product;
             InitializeComponent();
+            ShowInfo();
+        }
+
+        private void ShowInfo()
+        {
+            manufacturerNameLabel.Text = $"{_product.Manufacturer.ManufacturerName} | {_product.ProductName}";
+            categoryLabel.Text = $"Категория: {_product.Category}";
+            stockLabel.Text = $"Количество: {_product.GetStock()}";
+            compositionLabel.Text = $"Состав: {_product.Сomposition}";
+            priceLabel.Text = $"Цена:\n {_product.GetPrice()} руб.";
+            idLabel.Text = $"Id: {_product.IdProduct}";
         }
     }
 }
