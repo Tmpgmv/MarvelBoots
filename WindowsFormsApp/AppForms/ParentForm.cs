@@ -27,5 +27,11 @@ namespace MarvelBoots.AppForms
         {
             backButton.Visible = false;
         }
+
+        public void SetTitle(string title)
+        {
+            this.Text = "\"Чудо Обувь\": " + title;
+            this.titleLabel.Text = title;
+        }
     }
 }
