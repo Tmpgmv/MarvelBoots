@@ -58,6 +58,7 @@
             this.loginButton.TabIndex = 3;
             this.loginButton.Text = "Вход";
             this.loginButton.UseVisualStyleBackColor = false;
+            this.loginButton.Click += new System.EventHandler(this.loginButton_Click);
             // 
             // guestButton
             // 

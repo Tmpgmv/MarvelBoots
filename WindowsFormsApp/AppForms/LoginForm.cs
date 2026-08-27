@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MarvelBoots.Services;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,6 +18,11 @@ namespace MarvelBoots.AppForms
             InitializeComponent();
             HideBackButton();
             SetTitle("Вход");
+        }
+
+        private void loginButton_Click(object sender, EventArgs e)
+        {
+            FormManager.NavigateTo(new ProductListForm(), this);
         }
     }
 }
