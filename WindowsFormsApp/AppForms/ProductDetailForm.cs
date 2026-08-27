@@ -24,6 +24,22 @@ namespace MarvelBoots.AppForms
         private void ProductDetailForm_Load(object sender, EventArgs e)
         {
             SelectData();
+            ShowInfo();
+        }
+
+        private void ShowInfo()
+        {
+            manufacturerNameLabel.Text = $"Производитель: {_product.Manufacturer.ManufacturerName}";
+            productNameLabel.Text = $"Наименование: {_product.ProductName}";
+            categoryLabel.Text = $"Категория: {_product.Category}";
+            subсategoryLabel.Text = $"Подкатегория: {_product.Subcategory}";
+            stockLabel.Text = $"Количество: {_product.GetStock()}";
+            compositionLabel.Text = $"Состав: {_product.Сomposition}";
+            priceLabel.Text = $"Цена:\n {_product.GetPrice()} руб.";
+            idLabel.Text = $"Id: {_product.IdProduct}";
+            photoPictureBox.Image = _product.GetImage();
+            descriptionLabel.Text = $"Описание: {_product.Description}";
+            sizeRangeLabel.Text = $"Размерный ряд: {_product.GetSizeRange()}";
         }
 
         private void SelectData()
