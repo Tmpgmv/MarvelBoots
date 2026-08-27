@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MarvelBoots.AppModels;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,8 +13,10 @@ namespace MarvelBoots.AppControls
 {
     public partial class ProductUserControl : UserControl
     {
-        public ProductUserControl()
+        private Product _product;
+        public ProductUserControl(Product product)
         {
+            _product = product;
             InitializeComponent();
         }
     }

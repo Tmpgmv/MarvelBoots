@@ -32,7 +32,7 @@ namespace MarvelBoots.AppForms
         {
             foreach (Product product in _products)
             {
-                flowLayoutPanel1.Controls.Add(new ProductUserControl());
+                flowLayoutPanel1.Controls.Add(new ProductUserControl(product));
             }
         }
 
