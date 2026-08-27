@@ -24,6 +24,11 @@ namespace MarvelBoots.AppForms
 
         private void ProductListForm_Load(object sender, EventArgs e)
         {
+            RefreshList();            
+        }
+
+        private void RefreshList()
+        {
             ClearProducts();
             SelectProducts();
             ShowProducts();
