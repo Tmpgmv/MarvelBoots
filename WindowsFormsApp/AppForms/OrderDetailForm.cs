@@ -1,4 +1,5 @@
-﻿using MarvelBoots.AppModels;
+﻿using MarvelBoots.AppControls;
+using MarvelBoots.AppModels;
 using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
@@ -28,6 +29,15 @@ namespace MarvelBoots.AppForms
             ShowConfirmIcon();
             SetTitle($"Заказ {EntityId}");
             ShowDeleteIcon();
+            ShowOrderProduct();
+        }
+
+        private void ShowOrderProduct()
+        {
+            foreach (OrderProduct op in _order.OrderProduct)
+            {
+                flowLayoutPanel1.Controls.Add(new OrderProductUserControl());
+            }
         }
 
         private void ShowDeleteIcon()
