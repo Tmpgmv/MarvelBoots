@@ -32,6 +32,12 @@ namespace MarvelBoots.AppForms
             ShowDeleteIcon();
             ShowOrderProduct();
             HighlightClosedPeriod();
+            ShowEditIcon();
+        }
+
+        private void ShowEditIcon()
+        {
+            editPictureBox.Visible = OrderManager.CanEdit(_order);
         }
 
         private void HighlightClosedPeriod()
