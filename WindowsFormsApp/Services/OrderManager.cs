@@ -18,7 +18,14 @@ namespace MarvelBoots.Services
 
         internal static Order GetOrCreateCart()
         {
-            throw new NotImplementedException();
+            Order cart = GetCart();
+
+            if (cart == null)
+            {
+                cart = CreateCart(GetCartOwner());
+            }
+
+            return cart;
         }
 
         private static User GetCartOwner()
