@@ -175,6 +175,9 @@
   <ItemGroup>
     <Content Include="doc\script.sql" />
     <Content Include="logo.ico" />
+    <None Include="Resources\cancel.png" />
+    <None Include="Resources\confirm.png" />
+    <None Include="Resources\pencil.png" />
     <None Include="Resources\cart.png" />
     <None Include="Resources\logo.png" />
   </ItemGroup>
