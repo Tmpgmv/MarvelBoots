@@ -95,5 +95,21 @@ namespace MarvelBoots.Services
             return cartExists;
         }
 
+        public static bool CanDelete(Order order)
+        {
+            // STUD Заказ в закрытом периоде удалить нельзя.
+
+            if (order.IdOrder <= Constant.LastOrderInClosedPeriod)
+            {
+                return false;
+            }
+
+            // STUD Менеджер и администратор могут удалить любой заказ.
+            // А авторизованный пользователь увидит только свой
+            // заказ в статусе корзина - тоже может его удалить.
+
+            return true;
+        }
+
     }
 }
