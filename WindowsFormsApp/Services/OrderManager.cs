@@ -123,5 +123,36 @@ namespace MarvelBoots.Services
             return UserSession.User.IsAdmin() && order.IdOrder > Constant.LastOrderInClosedPeriod;
         }
 
+        public static bool CanEditAndConfirmCart(Order order)
+        {
+
+            // Принцип: если может редактировать, может и подтвердить заказ.
+
+            // Администратор может все.
+            // Авторизованный пользователь и менеджер: может манимулировать
+            // только заказом, который он сам создал.
+
+            bool can = false;
+
+            // Только корзины (отсекли подтвержденные заказы).
+            // Администратор перед редактированием должен перевести
+            // заказ в статус "Корзина".
+            if (CartExists())
+            {
+                if (UserSession.User.IsAdmin())
+                {
+                    can = true;
+                }
+                else
+                {
+                    // Только заказы, которые сам создал.                    
+                    Order cart = GetCart();
+                    can = cart.IdOrder == order.IdOrder;
+                }
+            }
+
+            return can;
+        }
+
     }
 }
