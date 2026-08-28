@@ -99,6 +99,7 @@
             this.deletePictureBox.TabIndex = 8;
             this.deletePictureBox.TabStop = false;
             this.deletePictureBox.Visible = false;
+            this.deletePictureBox.Click += new System.EventHandler(this.deletePictureBox_Click);
             // 
             // confirmPictureBox
             // 

@@ -52,5 +52,16 @@ namespace MarvelBoots.AppForms
         {
             _order = Program.context.Order.Find(EntityId);
         }
+
+        private void deletePictureBox_Click(object sender, EventArgs e)
+        {
+            // STUD Удалить заказ.
+            OrderManager.DeleteOrder(_order);
+            // STUD Пересчитать итоги.
+            ProductManager.RecalculateStock();
+
+            // STUD Переадресация без сохранения истории.
+            FormManager.NavigateTo(new ProductListForm(), this, false);
+        }
     }
 }
