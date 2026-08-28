@@ -22,6 +22,12 @@ namespace MarvelBoots.AppForms
         {
             InitializeComponent();
             SetTitle("Каталог товаров");
+            ShowOrdersButton();
+        }
+
+        private void ShowOrdersButton()
+        {
+            ordersButton.Visible = UserSession.User.IsAdmin() || UserSession.User.IsManager();
         }
 
         private void ProductListForm_Load(object sender, EventArgs e)
