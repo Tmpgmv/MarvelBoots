@@ -51,9 +51,16 @@ namespace MarvelBoots.AppForms
             }
             else
             {
+                HideClientComboBox();
                 LoadData();
                 ShowData();
             }
+        }
+
+        private void HideClientComboBox()
+        {
+            label1.Visible = false;
+            clientComboBox.Visible = false;
         }
 
         private void ShowData()
