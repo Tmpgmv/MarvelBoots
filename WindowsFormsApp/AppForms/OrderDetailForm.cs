@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MarvelBoots.AppModels;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,14 +8,35 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using WindowsFormsApp;
 
 namespace MarvelBoots.AppForms
 {
     public partial class OrderDetailForm : ParentForm
     {
+        private Order _order;
         public OrderDetailForm()
         {
             InitializeComponent();
+        }
+
+        private void OrderDetailForm_Load(object sender, EventArgs e)
+        {
+            SelectData();
+            ShowInfo();
+        }
+
+        private void ShowInfo()
+        {
+            clientLabel.Text = $"Клиент: {_order.User}";
+            dateLabel.Text = $"Дата: {_order.Date}";
+            statusLabel.Text = $"Статус: {_order.Status}";
+            grandTotalLabel.Text = $"Итого по заказу:\n{_order.GrandTotal()} руб.";
+        }
+
+        private void SelectData()
+        {
+            _order = Program.context.Order.Find(EntityId);
         }
     }
 }

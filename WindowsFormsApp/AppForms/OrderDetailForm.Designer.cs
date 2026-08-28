@@ -30,13 +30,13 @@
         {
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.grandTotalLabel = new System.Windows.Forms.Label();
             this.deletePictureBox = new System.Windows.Forms.PictureBox();
             this.confirmPictureBox = new System.Windows.Forms.PictureBox();
             this.editPictureBox = new System.Windows.Forms.PictureBox();
             this.statusLabel = new System.Windows.Forms.Label();
             this.dateLabel = new System.Windows.Forms.Label();
             this.clientLabel = new System.Windows.Forms.Label();
-            this.grandTotalLabel = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel2.SuspendLayout();
             this.splitContainer1.SuspendLayout();
@@ -77,6 +77,16 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(800, 50);
             this.panel1.TabIndex = 2;
+            // 
+            // grandTotalLabel
+            // 
+            this.grandTotalLabel.AutoSize = true;
+            this.grandTotalLabel.Font = new System.Drawing.Font("Calibri", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.grandTotalLabel.Location = new System.Drawing.Point(336, 10);
+            this.grandTotalLabel.Name = "grandTotalLabel";
+            this.grandTotalLabel.Size = new System.Drawing.Size(36, 13);
+            this.grandTotalLabel.TabIndex = 9;
+            this.grandTotalLabel.Text = "label1";
             // 
             // deletePictureBox
             // 
@@ -141,16 +151,6 @@
             this.clientLabel.TabIndex = 0;
             this.clientLabel.Text = "label1";
             // 
-            // grandTotalLabel
-            // 
-            this.grandTotalLabel.AutoSize = true;
-            this.grandTotalLabel.Font = new System.Drawing.Font("Calibri", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.grandTotalLabel.Location = new System.Drawing.Point(336, 10);
-            this.grandTotalLabel.Name = "grandTotalLabel";
-            this.grandTotalLabel.Size = new System.Drawing.Size(36, 13);
-            this.grandTotalLabel.TabIndex = 9;
-            this.grandTotalLabel.Text = "label1";
-            // 
             // OrderDetailForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -158,6 +158,7 @@
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Name = "OrderDetailForm";
             this.Text = "OrderDetailForm";
+            this.Load += new System.EventHandler(this.OrderDetailForm_Load);
             this.splitContainer1.Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).EndInit();
             this.splitContainer1.ResumeLayout(false);
