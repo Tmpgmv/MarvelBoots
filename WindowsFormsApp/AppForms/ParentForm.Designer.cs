@@ -125,6 +125,7 @@
             this.logoPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.logoPictureBox.TabIndex = 0;
             this.logoPictureBox.TabStop = false;
+            this.logoPictureBox.Click += new System.EventHandler(this.logoPictureBox_Click);
             this.logoPictureBox.MouseHover += new System.EventHandler(this.logoPictureBox_MouseHover);
             // 
             // ParentForm

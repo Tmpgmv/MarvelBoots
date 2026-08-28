@@ -78,5 +78,13 @@ namespace MarvelBoots.AppForms
                 logoPictureBox.Cursor = Cursors.Hand;
             }
         }
+
+        private void logoPictureBox_Click(object sender, EventArgs e)
+        {
+            if (!(this.GetType() == typeof(LoginForm) || this.GetType() == typeof(ProductListForm)))
+            {
+                FormManager.NavigateTo(new ProductListForm(), this);
+            }
+        }
     }
 }
