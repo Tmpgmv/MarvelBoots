@@ -111,5 +111,17 @@ namespace MarvelBoots.Services
             return true;
         }
 
+        public static bool CanEdit(Order order)
+        {
+            // STUD Администратор может редактировать любой заказ
+            // (кроме попадающих в закрытый период).
+            // Т.е. может ли данный пользователь вносить - вносить изменения в таблицу Order.
+
+            // STUD Редактирует заказы только администратор.
+            // Редактировать заказ а закрытом периде нельзя.
+
+            return UserSession.User.IsAdmin() && order.IdOrder > Constant.LastOrderInClosedPeriod;
+        }
+
     }
 }
