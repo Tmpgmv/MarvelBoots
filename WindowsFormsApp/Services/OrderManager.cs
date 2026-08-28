@@ -13,7 +13,33 @@ namespace MarvelBoots.Services
     {
         internal static void CreateOrUpdateOrderProduct(Product product, double size, int amount)
         {
-            throw new NotImplementedException();
+            // STUD Консолидировать заказ: при совпадении товара
+            // и размера не создавать новую запись в таблице, а добавить к существующей.
+
+            Order cart = GetCart();
+
+            OrderProduct existing = cart.OrderProduct.
+                Where(op => op.Product.IdProduct == product.IdProduct &&
+                      op.Size == size).FirstOrDefault();
+
+            if (existing != null)
+            {
+                // STUD Нашли - обновляем.
+                existing.Amount += amount;
+            }
+            else
+            {
+                // STUD Товара в корзине нет - просто создаем запись.
+                OrderProduct orderProduct = new OrderProduct();
+                orderProduct.Order = cart;
+                orderProduct.Product = product;
+                orderProduct.Size = size;
+                orderProduct.Amount = amount;
+                orderProduct.OrderProductPrice = product.GetPrice();
+                Program.context.OrderProduct.Add(orderProduct);
+            }
+
+            Program.context.SaveChanges();
         }
 
         internal static Order GetOrCreateCart()
