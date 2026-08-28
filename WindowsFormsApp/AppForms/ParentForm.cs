@@ -43,6 +43,12 @@ namespace MarvelBoots.AppForms
         private void ParentForm_Load(object sender, EventArgs e)
         {
             ShowUser();
+            ShowCartIcon();
+        }
+
+        private void ShowCartIcon()
+        {
+            cartPictureBox.Visible = OrderManager.CartExists();
         }
 
         private void ShowUser()
