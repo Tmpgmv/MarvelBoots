@@ -1,4 +1,5 @@
 ﻿using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -24,6 +25,12 @@ namespace MarvelBoots.AppForms
         {
             SelectData();
             ShowInfo();
+            ShowConfirmIcon();
+        }
+
+        private void ShowConfirmIcon()
+        {
+            confirmPictureBox.Visible = OrderManager.CanEditAndConfirmCart(_order);
         }
 
         private void ShowInfo()
