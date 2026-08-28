@@ -1,0 +1,39 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace MarvelBoots.AppForms
+{
+    public partial class OrderCreateUpdateForm : ParentForm
+    {
+        public OrderCreateUpdateForm()
+        {
+            InitializeComponent();
+        }
+
+        public void SetTitle()
+        {
+            bool isNew = EntityId < 0;
+
+            if (isNew)
+            {
+                SetTitle($"Новый заказ");
+            }
+            else
+            {
+                SetTitle($"Изменить заказ {EntityId}");
+            }
+        }
+
+        private void OrderCreateUpdateForm_Load(object sender, EventArgs e)
+        {
+            SetTitle();
+        }
+    }
+}
