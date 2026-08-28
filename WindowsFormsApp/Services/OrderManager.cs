@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 using WindowsFormsApp;
 
 namespace MarvelBoots.Services
@@ -154,5 +155,26 @@ namespace MarvelBoots.Services
             return can;
         }
 
+        internal static void DeleteOrder(Order order)
+        {
+            // STUD Запросить подтверждение.
+            DialogResult confirmed = MessageBox.Show("Удалить безвозвратно?",
+                "Удалить безвозвратно?", MessageBoxButtons.OKCancel, MessageBoxIcon.Warning);
+
+            if (confirmed != DialogResult.OK)
+            {
+                return;
+            }
+
+            // STUD Удалить заказ.
+            Program.context.Order.Remove(order);
+            Program.context.SaveChanges();
+
+            // STUD Сообщить пользователю.
+            MessageBox.Show($"Заказ {order.IdOrder} удален.",
+                $"Заказ {order.IdOrder} удален.",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Exclamation);
+        }
     }
 }
