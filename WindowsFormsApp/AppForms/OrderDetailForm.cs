@@ -26,6 +26,7 @@ namespace MarvelBoots.AppForms
             SelectData();
             ShowInfo();
             ShowConfirmIcon();
+            SetTitle($"Заказ {EntityId}");
         }
 
         private void ShowConfirmIcon()
