@@ -75,6 +75,7 @@
             this.cartPictureBox.TabIndex = 5;
             this.cartPictureBox.TabStop = false;
             this.cartPictureBox.Visible = false;
+            this.cartPictureBox.Click += new System.EventHandler(this.cartPictureBox_Click);
             // 
             // roleLabel
             // 

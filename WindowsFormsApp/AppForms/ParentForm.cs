@@ -1,4 +1,5 @@
-﻿using MarvelBoots.Services;
+﻿using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -58,6 +59,16 @@ namespace MarvelBoots.AppForms
                 fullNameLabel.Text = $"{UserSession.User}";
                 roleLabel.Text = UserSession.User.Role;
             }
+        }
+
+        private void cartPictureBox_Click(object sender, EventArgs e)
+        {
+            Order cart = OrderManager.GetCart();
+
+            OrderDetailForm whereTo = new OrderDetailForm();
+            whereTo.EntityId = cart.IdOrder;
+
+            FormManager.NavigateTo(whereTo, this);
         }
     }
 }

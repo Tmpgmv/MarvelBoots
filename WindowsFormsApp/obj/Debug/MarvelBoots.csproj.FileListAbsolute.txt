@@ -39,3 +39,4 @@ C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\bin\Debug
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.ProductListForm.resources
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppControls.ProductUserControl.resources
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.ProductDetailForm.resources
+C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.OrderDetailForm.resources
