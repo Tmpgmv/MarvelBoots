@@ -70,5 +70,13 @@ namespace MarvelBoots.AppForms
 
             FormManager.NavigateTo(whereTo, this);
         }
+
+        private void logoPictureBox_MouseHover(object sender, EventArgs e)
+        {
+            if (!(this.GetType() == typeof(LoginForm) || this.GetType() == typeof(ProductListForm)))
+            {
+                logoPictureBox.Cursor = Cursors.Hand;
+            }
+        }
     }
 }
