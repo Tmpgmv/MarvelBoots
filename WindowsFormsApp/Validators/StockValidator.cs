@@ -43,7 +43,18 @@ namespace MarvelBoots.Validators
 
         internal static void NonNegative(Order order)
         {
-            throw new NotImplementedException();
+            // STUD 
+            // Заказ при подтверждении не формирует
+            // отрицательных остатков.
+
+            foreach (OrderProduct op in order.OrderProduct)
+            {
+                ProductSize productSize = Program.context.ProductSize.Where(cur => cur.ProductId == op.ProductId && cur.Size == op.Size).FirstOrDefault();
+                if (productSize.Stock < op.Amount)
+                {
+                    throw new ValidationException($"По товарной позиции {productSize.Product}, размер {productSize.Size} заказывается товара больше, чем есть на складе. На складе:  {productSize.Stock}");
+                }
+            }
         }
     }
 }
