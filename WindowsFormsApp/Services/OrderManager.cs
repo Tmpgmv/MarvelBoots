@@ -59,7 +59,7 @@ namespace MarvelBoots.Services
 
         private static User GetCartOwner()
         {
-            return UserSession.User;
+            return UserSession.CartUser == null ? UserSession.User : UserSession.CartUser;
         }
 
         public static Order CreateCart(User user)
