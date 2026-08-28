@@ -75,6 +75,7 @@
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Name = "OrderListForm";
             this.Text = "OrderListForm";
+            this.Load += new System.EventHandler(this.OrderListForm_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
             this.splitContainer1.Panel1.PerformLayout();
             this.splitContainer1.Panel2.ResumeLayout(false);

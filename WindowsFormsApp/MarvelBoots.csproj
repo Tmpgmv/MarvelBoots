@@ -147,6 +147,9 @@
     <EmbeddedResource Include="AppControls\OrderProductUserControl.resx">
       <DependentUpon>OrderProductUserControl.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="AppControls\OrderUserControl.resx">
+      <DependentUpon>OrderUserControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="AppControls\ProductUserControl.resx">
       <DependentUpon>ProductUserControl.cs</DependentUpon>
     </EmbeddedResource>
