@@ -36,5 +36,19 @@ namespace MarvelBoots.Services
             Program.context.SaveChanges();
             return order;
         }
+
+        public static Order GetCart()
+        {
+            var cartOwner = GetCartOwner();
+            if (cartOwner == null)
+            {
+                return null;
+            }
+
+            return Program.context.Order
+                .FirstOrDefault(o => o.Status == Constant.Cart &&
+                                     o.UserId == cartOwner.IdUser &&
+                                     o.IdOrder > Constant.LastOrderInClosedPeriod);
+        }
     }
 }
