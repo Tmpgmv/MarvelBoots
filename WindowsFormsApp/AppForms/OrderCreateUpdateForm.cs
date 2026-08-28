@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MarvelBoots.AppModels;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -13,6 +14,7 @@ namespace MarvelBoots.AppForms
 {
     public partial class OrderCreateUpdateForm : ParentForm
     {
+        private Order _order;
         public OrderCreateUpdateForm()
         {
             InitializeComponent();
@@ -49,7 +51,20 @@ namespace MarvelBoots.AppForms
             }
             else
             {
+                LoadData();
+                ShowData();
             }
+        }
+
+        private void ShowData()
+        {
+            dateTimePicker.Value = _order.Date;
+            statusComboBox.SelectedItem = _order.Status;
+        }
+
+        private void LoadData()
+        {
+            _order = Program.context.Order.Find(EntityId);
         }
 
         private void HideFieldsInNewOrder()
