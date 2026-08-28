@@ -22,6 +22,15 @@ namespace MarvelBoots.AppForms
         {
             InitializeComponent();
             SetTitle("Карточка товара");
+            ShowToCartControls();
+        }
+
+        private void ShowToCartControls()
+        {
+            bool visibility = UserSession.User.IsClient() || OrderManager.CartExists();
+            amountLabel.Visible = visibility;
+            toCartButton.Visible = visibility;
+            amountNumericUpDown.Visible = visibility;
         }
 
         private void ProductDetailForm_Load(object sender, EventArgs e)
