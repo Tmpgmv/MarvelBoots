@@ -179,7 +179,25 @@ namespace MarvelBoots.Services
 
         internal static void DeleteOrderProduct(OrderProduct orderProduct)
         {
-            throw new NotImplementedException();
+            // STUD Запросить подтверждение.
+            DialogResult confirmed = MessageBox.Show("Удалить безвозвратно?",
+                "Удалить безвозвратно?", MessageBoxButtons.OKCancel, MessageBoxIcon.Warning);
+
+            if (confirmed != DialogResult.OK)
+            {
+                return;
+            }
+
+
+            // STUD Уведомить пользователя.
+            MessageBox.Show($"Товар {orderProduct.Product.IdProduct} удален из заказа.",
+                $"Товар {orderProduct.Product.IdProduct} удален из заказа.",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Exclamation);
+
+            // STUD Удалить, сохранить изменения.
+            Program.context.OrderProduct.Remove(orderProduct);
+            Program.context.SaveChanges();
         }
     }
 }
