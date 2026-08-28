@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MarvelBoots.AppModels;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,9 +13,20 @@ namespace MarvelBoots.AppControls
 {
     public partial class OrderUserControl : UserControl
     {
-        public OrderUserControl()
+        private Order _order;
+        public OrderUserControl(Order order)
         {
+            _order = order;
             InitializeComponent();
+            ShowInfo();
+        }
+
+        private void ShowInfo()
+        {
+            idLabel.Text = $"Id: {_order.IdOrder}";
+            dateLabel.Text = $"Дата: {_order.Date}";
+            clientLabel.Text = $"Клиент: {_order.User}";
+            statusLabel.Text = $"Статус: {_order.Status}";
         }
     }
 }

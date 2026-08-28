@@ -32,7 +32,7 @@ namespace MarvelBoots.AppForms
         {
             foreach (Order order in _orders)
             {
-                flowLayoutPanel1.Controls.Add(new OrderUserControl());
+                flowLayoutPanel1.Controls.Add(new OrderUserControl(order));
             }
         }
 
