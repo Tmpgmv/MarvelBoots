@@ -73,6 +73,12 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AppConstants\Constant.cs" />
+    <Compile Include="AppControls\OrderProductUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AppControls\OrderProductUserControl.Designer.cs">
+      <DependentUpon>OrderProductUserControl.cs</DependentUpon>
+    </Compile>
     <Compile Include="AppControls\ProductUserControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -122,6 +128,7 @@
     <Compile Include="Services\AuthManager.cs" />
     <Compile Include="Services\FormManager.cs" />
     <Compile Include="Services\OrderManager.cs" />
+    <Compile Include="Services\ProductManager.cs" />
     <Compile Include="Services\UserSession.cs" />
     <Compile Include="Validators\StockValidator.cs" />
     <EmbeddedResource Include="AppControls\ProductUserControl.resx">
