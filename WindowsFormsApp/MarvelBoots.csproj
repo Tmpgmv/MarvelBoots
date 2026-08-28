@@ -79,6 +79,12 @@
     <Compile Include="AppControls\OrderProductUserControl.Designer.cs">
       <DependentUpon>OrderProductUserControl.cs</DependentUpon>
     </Compile>
+    <Compile Include="AppControls\OrderUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AppControls\OrderUserControl.Designer.cs">
+      <DependentUpon>OrderUserControl.cs</DependentUpon>
+    </Compile>
     <Compile Include="AppControls\ProductUserControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
