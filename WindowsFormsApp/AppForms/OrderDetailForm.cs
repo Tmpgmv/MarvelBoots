@@ -27,6 +27,12 @@ namespace MarvelBoots.AppForms
             ShowInfo();
             ShowConfirmIcon();
             SetTitle($"Заказ {EntityId}");
+            ShowDeleteIcon();
+        }
+
+        private void ShowDeleteIcon()
+        {
+            deletePictureBox.Visible = OrderManager.CanDelete(_order);
         }
 
         private void ShowConfirmIcon()
