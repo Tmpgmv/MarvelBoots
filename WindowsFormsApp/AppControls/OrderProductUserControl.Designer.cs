@@ -30,14 +30,14 @@
         {
             this.photoPictureBox = new System.Windows.Forms.PictureBox();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.deleteButton = new System.Windows.Forms.Button();
             this.idLabel = new System.Windows.Forms.Label();
             this.totalLabel = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.priceLabel = new System.Windows.Forms.Label();
             this.stockLabel = new System.Windows.Forms.Label();
             this.sizeLabel = new System.Windows.Forms.Label();
             this.manufacturerNameLabel = new System.Windows.Forms.Label();
-            this.priceLabel = new System.Windows.Forms.Label();
-            this.deleteButton = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.photoPictureBox)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -61,6 +61,19 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(100, 100);
             this.panel1.TabIndex = 1;
+            // 
+            // deleteButton
+            // 
+            this.deleteButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(178)))), ((int)(((byte)(175)))));
+            this.deleteButton.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.deleteButton.Location = new System.Drawing.Point(0, 48);
+            this.deleteButton.Margin = new System.Windows.Forms.Padding(20);
+            this.deleteButton.Name = "deleteButton";
+            this.deleteButton.Size = new System.Drawing.Size(100, 23);
+            this.deleteButton.TabIndex = 3;
+            this.deleteButton.Text = "Удалить";
+            this.deleteButton.UseVisualStyleBackColor = false;
+            this.deleteButton.Click += new System.EventHandler(this.deleteButton_Click);
             // 
             // idLabel
             // 
@@ -93,6 +106,15 @@
             this.panel2.Size = new System.Drawing.Size(460, 100);
             this.panel2.TabIndex = 2;
             // 
+            // priceLabel
+            // 
+            this.priceLabel.AutoSize = true;
+            this.priceLabel.Location = new System.Drawing.Point(0, 53);
+            this.priceLabel.Name = "priceLabel";
+            this.priceLabel.Size = new System.Drawing.Size(35, 13);
+            this.priceLabel.TabIndex = 2;
+            this.priceLabel.Text = "label1";
+            // 
             // stockLabel
             // 
             this.stockLabel.AutoSize = true;
@@ -120,27 +142,6 @@
             this.manufacturerNameLabel.TabIndex = 0;
             this.manufacturerNameLabel.Text = "label1";
             this.manufacturerNameLabel.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // priceLabel
-            // 
-            this.priceLabel.AutoSize = true;
-            this.priceLabel.Location = new System.Drawing.Point(0, 53);
-            this.priceLabel.Name = "priceLabel";
-            this.priceLabel.Size = new System.Drawing.Size(35, 13);
-            this.priceLabel.TabIndex = 2;
-            this.priceLabel.Text = "label1";
-            // 
-            // deleteButton
-            // 
-            this.deleteButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(178)))), ((int)(((byte)(175)))));
-            this.deleteButton.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.deleteButton.Location = new System.Drawing.Point(0, 48);
-            this.deleteButton.Margin = new System.Windows.Forms.Padding(20);
-            this.deleteButton.Name = "deleteButton";
-            this.deleteButton.Size = new System.Drawing.Size(100, 23);
-            this.deleteButton.TabIndex = 3;
-            this.deleteButton.Text = "Удалить";
-            this.deleteButton.UseVisualStyleBackColor = false;
             // 
             // OrderProductUserControl
             // 

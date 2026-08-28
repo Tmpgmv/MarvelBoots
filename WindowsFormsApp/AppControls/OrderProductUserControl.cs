@@ -1,4 +1,6 @@
-﻿using MarvelBoots.AppModels;
+﻿using MarvelBoots.AppForms;
+using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -30,6 +32,18 @@ namespace MarvelBoots.AppControls
             priceLabel.Text = $"Цена: {_orderProduct.OrderProductPrice} руб.";
             idLabel.Text = $"Id: {_orderProduct.Product.IdProduct}";
             photoPictureBox.Image = _orderProduct.Product.GetImage();
+        }
+
+        private void deleteButton_Click(object sender, EventArgs e)
+        {
+            // STUD Удалить товарную позицию.
+            OrderManager.DeleteOrderProduct(_orderProduct);
+
+            // STUD Перейти на форму заказа.
+            OrderDetailForm currentForm = (OrderDetailForm)this.Parent.Parent.Parent.Parent;
+            OrderDetailForm whereTo = new OrderDetailForm();
+            whereTo.EntityId = currentForm.EntityId;
+            FormManager.NavigateTo(whereTo, currentForm, false);
         }
     }
 }

@@ -176,5 +176,10 @@ namespace MarvelBoots.Services
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Exclamation);
         }
+
+        internal static void DeleteOrderProduct(OrderProduct orderProduct)
+        {
+            throw new NotImplementedException();
+        }
     }
 }
