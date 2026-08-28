@@ -98,6 +98,21 @@ namespace MarvelBoots.Services
             return cartExists;
         }
 
+        public static bool CartExists(User user)
+        {
+            // У конкретного пользователя 
+            // корзина есть?
+            Order cart = Program.context.Order.
+                    Where(o => o.Status == Constant.Cart &&
+                          o.UserId == user.IdUser &&
+                          o.IdOrder > Constant.LastOrderInClosedPeriod).
+                    FirstOrDefault();
+
+            return cart != null;
+        }
+
+
+
         public static bool CanDelete(Order order)
         {
             // STUD Заказ в закрытом периоде удалить нельзя.
