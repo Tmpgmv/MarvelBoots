@@ -21,6 +21,12 @@ namespace MarvelBoots.AppControls
             _orderProduct = orderProduct;
             InitializeComponent();
             ShowInfo();
+            ShowDeleteButton();
+        }
+
+        private void ShowDeleteButton()
+        {
+            deleteButton.Visible = OrderManager.CanEditAndConfirmCart(_orderProduct.Order);
         }
 
         private void ShowInfo()
