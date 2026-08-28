@@ -1,5 +1,6 @@
 ﻿using MarvelBoots.AppControls;
 using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -39,6 +40,11 @@ namespace MarvelBoots.AppForms
         private void SelectOrders()
         {
             _orders = Program.context.Order.OrderBy(o => o.Date).ToList();
+        }
+
+        private void newOrderButton_Click(object sender, EventArgs e)
+        {
+            FormManager.NavigateTo(new OrderCreateUpdateForm(), this);
         }
     }
 }

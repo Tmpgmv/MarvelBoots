@@ -43,3 +43,4 @@ C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppControls.OrderProductUserControl.resources
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.OrderListForm.resources
 C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppControls.OrderUserControl.resources
+C:\Users\grablevskiy\Documents\MarvelBoots\MarvelBoots\WindowsFormsApp\obj\Debug\MarvelBoots.AppForms.OrderCreateUpdateForm.resources

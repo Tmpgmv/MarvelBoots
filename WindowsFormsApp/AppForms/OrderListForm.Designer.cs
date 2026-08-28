@@ -67,6 +67,7 @@
             this.newOrderButton.TabIndex = 3;
             this.newOrderButton.Text = "Новый заказ";
             this.newOrderButton.UseVisualStyleBackColor = false;
+            this.newOrderButton.Click += new System.EventHandler(this.newOrderButton_Click);
             // 
             // OrderListForm
             // 

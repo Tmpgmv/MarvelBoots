@@ -97,6 +97,12 @@
     <Compile Include="AppForms\LoginForm.Designer.cs">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="AppForms\OrderCreateUpdateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AppForms\OrderCreateUpdateForm.Designer.cs">
+      <DependentUpon>OrderCreateUpdateForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="AppForms\OrderDetailForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -155,6 +161,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="AppForms\LoginForm.resx">
       <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AppForms\OrderCreateUpdateForm.resx">
+      <DependentUpon>OrderCreateUpdateForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="AppForms\OrderDetailForm.resx">
       <DependentUpon>OrderDetailForm.cs</DependentUpon>
