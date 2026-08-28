@@ -5,6 +5,7 @@ namespace MarvelBoots.AppModels
     using System.ComponentModel.DataAnnotations;
     using System.ComponentModel.DataAnnotations.Schema;
     using System.Data.Entity.Spatial;
+    using System.Linq;
 
     [Table("Order")]
     public partial class Order
@@ -31,5 +32,13 @@ namespace MarvelBoots.AppModels
 
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<OrderProduct> OrderProduct { get; set; }
+
+        // STUD {
+
+        public Decimal GrandTotal()
+        {
+            return this.OrderProduct.Sum(op => op.Amount * op.OrderProductPrice);
+        }
+        // } STUD 
     }
 }
