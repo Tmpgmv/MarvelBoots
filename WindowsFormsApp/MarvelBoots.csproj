@@ -131,6 +131,9 @@
     <Compile Include="Services\ProductManager.cs" />
     <Compile Include="Services\UserSession.cs" />
     <Compile Include="Validators\StockValidator.cs" />
+    <EmbeddedResource Include="AppControls\OrderProductUserControl.resx">
+      <DependentUpon>OrderProductUserControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="AppControls\ProductUserControl.resx">
       <DependentUpon>ProductUserControl.cs</DependentUpon>
     </EmbeddedResource>
