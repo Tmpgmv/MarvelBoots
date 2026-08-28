@@ -83,5 +83,17 @@ namespace MarvelBoots.Services
                                      o.UserId == cartOwner.IdUser &&
                                      o.IdOrder > Constant.LastOrderInClosedPeriod);
         }
+
+        public static bool CartExists()
+        {
+            // STUD У текущего пользователя информационной системы
+            // есть доступ к корзине?
+            Order cart = GetCart();
+
+            bool cartExists = cart != null;
+
+            return cartExists;
+        }
+
     }
 }
