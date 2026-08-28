@@ -40,5 +40,10 @@ namespace MarvelBoots.Validators
                 throw new ValidationException($"Вы заказываете {toBeOrdered} с учетом товара в корзине. Это больше, чем есть на складе. Товарный запас {productSize.Stock} шт.");
             }
         }
+
+        internal static void NonNegative(Order order)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

@@ -1,7 +1,9 @@
 ﻿using MarvelBoots.AppConstants;
 using MarvelBoots.AppModels;
+using MarvelBoots.Validators;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -200,9 +202,66 @@ namespace MarvelBoots.Services
             Program.context.SaveChanges();
         }
 
-        internal static void UpdateOrder(Order order, DateTime now, string confirmed)
+        internal static void UpdateOrder(Order order, DateTime newDate, string newStatus)
         {
-            throw new NotImplementedException();
+            try
+            {
+                if (order.Status == Constant.Cart && newStatus == Constant.Confirmed)
+                {
+                    // STUD Если новый статус - "Подтвержден", 
+                    // валидация (заказ должен быть непустым).
+
+                    OrderValidator.NotEmpty(order);
+                    StockValidator.NonNegative(order);
+
+                    if (!UserSession.User.IsAdmin())
+                    {
+                        // Подтверждать заказ могут: авторизованный пользователь,
+                        // менеджер и администратор. 
+                        // Если не администратор, эта операция неотвратима - запросить подтверждение.                        
+                        DialogResult agreed = MessageBox.Show("Отмена заказа невозможна. Подтвердить заказ?",
+                                                                 "Отмена заказа невозможна. Подтвердить заказ?",
+                                                                 MessageBoxButtons.OKCancel,
+                                                                 MessageBoxIcon.Warning);
+
+                        if (agreed != DialogResult.OK)
+                        {
+                            return;
+                        }
+
+                    }
+
+
+
+                }
+                else
+                {
+                    // Если новый статус - корзина: добавить заказчика в сессию CartUser.
+                    UserSession.CartUser = order.User;
+                }
+
+                // Изменить заказ.
+                order.Date = newDate;
+                order.Status = newStatus;
+                Program.context.SaveChanges();
+
+                // Пересчитать итоги.
+                ProductManager.RecalculateStock();
+
+                // Сообщить пользователю.
+                MessageBox.Show("Заказ сохранен.",
+                                "Заказ сохранен.",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information);
+
+            }
+            catch (ValidationException ex)
+            {
+                MessageBox.Show(ex.Message,
+                                ex.Message,
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information);
+            }
         }
     }
 }
