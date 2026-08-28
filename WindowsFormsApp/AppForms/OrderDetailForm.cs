@@ -1,4 +1,5 @@
-﻿using MarvelBoots.AppControls;
+﻿using MarvelBoots.AppConstants;
+using MarvelBoots.AppControls;
 using MarvelBoots.AppModels;
 using MarvelBoots.Services;
 using System;
@@ -72,6 +73,18 @@ namespace MarvelBoots.AppForms
 
             // STUD Переадресация без сохранения истории.
             FormManager.NavigateTo(new ProductListForm(), this, false);
+        }
+
+        private void confirmPictureBox_Click(object sender, EventArgs e)
+        {
+            // STUD Подтвердить заказ.
+            OrderManager.UpdateOrder(_order, DateTime.Now, Constant.Confirmed);
+
+            // STUD Пересчитать итоги.
+            ProductManager.RecalculateStock();
+
+            // STUD Переадресация.
+            FormManager.NavigateTo(new ProductListForm(), this);
         }
     }
 }

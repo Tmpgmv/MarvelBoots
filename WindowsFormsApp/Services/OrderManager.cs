@@ -199,5 +199,10 @@ namespace MarvelBoots.Services
             Program.context.OrderProduct.Remove(orderProduct);
             Program.context.SaveChanges();
         }
+
+        internal static void UpdateOrder(Order order, DateTime now, string confirmed)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

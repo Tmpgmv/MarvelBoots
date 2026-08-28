@@ -112,6 +112,7 @@
             this.confirmPictureBox.TabIndex = 7;
             this.confirmPictureBox.TabStop = false;
             this.confirmPictureBox.Visible = false;
+            this.confirmPictureBox.Click += new System.EventHandler(this.confirmPictureBox_Click);
             // 
             // editPictureBox
             // 
