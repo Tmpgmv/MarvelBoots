@@ -149,6 +149,11 @@ namespace MarvelBoots.AppModels
             return String.Join(", ", sizes);
         }
 
+        public override string ToString()
+        {
+            return $"Id: {IdProduct} ({ProductName})";
+        }
+
         // } STUD
     }
 }
