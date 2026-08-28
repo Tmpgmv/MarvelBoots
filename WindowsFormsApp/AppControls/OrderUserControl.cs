@@ -21,6 +21,15 @@ namespace MarvelBoots.AppControls
             InitializeComponent();
             ShowInfo();
             HighlightUnconfirmed();
+            HighlightClosedPeriod();
+        }
+
+        private void HighlightClosedPeriod()
+        {
+            if (_order.IdOrder <= Constant.LastOrderInClosedPeriod)
+            {
+                BackColor = Color.LightGray;
+            }
         }
 
         private void HighlightUnconfirmed()
