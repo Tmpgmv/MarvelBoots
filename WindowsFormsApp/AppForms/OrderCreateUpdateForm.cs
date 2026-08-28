@@ -1,4 +1,5 @@
 ﻿using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -85,6 +86,47 @@ namespace MarvelBoots.AppForms
         private void FillClientDataSource()
         {
             clientComboBox.DataSource = Program.context.User.Where(u => u.Role == "Авторизованный пользователь").OrderBy(u => u.LastName).ToList();
+        }
+
+        private void saveButton_Click(object sender, EventArgs e)
+        {
+            bool isNew = EntityId < 0;
+
+            if (isNew)
+            {
+                User user = (User)clientComboBox.SelectedItem;
+                
+                if (OrderManager.CartExists(user))
+                {
+                    if (UserSession.User.IsAdmin())
+                    {
+                        UserSession.CartUser = user;
+                    }
+
+                    MessageBox.Show($"У пользователя {user} уже есть заказ в статусе \"Корзина\".",
+                                    $"У пользователя {user} уже есть заказ в статусе \"Корзина\".",
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Information);
+                }
+                else
+                {
+                    // STUD Корзины у пользователя нет - сохранить пользователя корзины в сессию.
+                    // И создать корзину.
+                    UserSession.CartUser = user;
+                    OrderManager.CreateCart(user);
+
+                    // Сообщение пользователю.
+                    MessageBox.Show($"Создана корзина для пользователя {user}.",
+                                    $"Создана корзина для пользователя {user}.",
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Information);
+                }
+                // Переадресация. 
+                FormManager.NavigateTo(new ProductListForm(), this);
+            }
+            else
+            {
+            }
         }
     }
 }
