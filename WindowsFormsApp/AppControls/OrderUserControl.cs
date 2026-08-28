@@ -1,4 +1,5 @@
-﻿using MarvelBoots.AppModels;
+﻿using MarvelBoots.AppConstants;
+using MarvelBoots.AppModels;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -19,6 +20,15 @@ namespace MarvelBoots.AppControls
             _order = order;
             InitializeComponent();
             ShowInfo();
+            HighlightUnconfirmed();
+        }
+
+        private void HighlightUnconfirmed()
+        {
+            if (_order.Status == Constant.Cart)
+            {
+                this.BackColor = ColorTranslator.FromHtml(Constant.LightRed);
+            }
         }
 
         private void ShowInfo()
