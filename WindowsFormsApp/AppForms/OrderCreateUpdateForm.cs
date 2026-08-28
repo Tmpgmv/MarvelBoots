@@ -126,6 +126,17 @@ namespace MarvelBoots.AppForms
             }
             else
             {
+                // STUD Если заказ не новый - изменить дату и/или статус.
+                // Клиента не меняем.
+                DateTime newDate = dateTimePicker.Value;
+                string newStatus = (string)statusComboBox.SelectedItem;
+
+                OrderManager.UpdateOrder(_order, newDate, newStatus);
+
+                //  Перейти в карточку заказа.
+                OrderDetailForm whereTo = new OrderDetailForm();
+                whereTo.EntityId = EntityId;
+                FormManager.NavigateTo(whereTo, this);
             }
         }
     }
