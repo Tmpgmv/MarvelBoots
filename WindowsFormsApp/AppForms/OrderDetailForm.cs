@@ -31,8 +31,16 @@ namespace MarvelBoots.AppForms
             SetTitle($"Заказ {EntityId}");
             ShowDeleteIcon();
             ShowOrderProduct();
+            HighlightClosedPeriod();
         }
 
+        private void HighlightClosedPeriod()
+        {
+            if (_order.IdOrder <= Constant.LastOrderInClosedPeriod)
+            {
+                BackColor = Color.LightGray;
+            }
+        }
         private void ShowOrderProduct()
         {
             foreach (OrderProduct op in _order.OrderProduct)
