@@ -29,10 +29,10 @@
         private void InitializeComponent()
         {
             this.panel1 = new System.Windows.Forms.Panel();
-            this.idLabel = new System.Windows.Forms.Label();
-            this.dateLabel = new System.Windows.Forms.Label();
-            this.clientLabel = new System.Windows.Forms.Label();
             this.statusLabel = new System.Windows.Forms.Label();
+            this.clientLabel = new System.Windows.Forms.Label();
+            this.dateLabel = new System.Windows.Forms.Label();
+            this.idLabel = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -46,36 +46,7 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(694, 58);
             this.panel1.TabIndex = 1;
-            // 
-            // idLabel
-            // 
-            this.idLabel.AutoSize = true;
-            this.idLabel.Location = new System.Drawing.Point(3, 0);
-            this.idLabel.Name = "idLabel";
-            this.idLabel.Size = new System.Drawing.Size(35, 13);
-            this.idLabel.TabIndex = 3;
-            this.idLabel.Text = "label1";
-            this.idLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // dateLabel
-            // 
-            this.dateLabel.AutoSize = true;
-            this.dateLabel.Location = new System.Drawing.Point(3, 13);
-            this.dateLabel.Name = "dateLabel";
-            this.dateLabel.Size = new System.Drawing.Size(35, 13);
-            this.dateLabel.TabIndex = 3;
-            this.dateLabel.Text = "label1";
-            this.dateLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // clientLabel
-            // 
-            this.clientLabel.AutoSize = true;
-            this.clientLabel.Location = new System.Drawing.Point(3, 26);
-            this.clientLabel.Name = "clientLabel";
-            this.clientLabel.Size = new System.Drawing.Size(35, 13);
-            this.clientLabel.TabIndex = 3;
-            this.clientLabel.Text = "label1";
-            this.clientLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.panel1.Click += new System.EventHandler(this.panel1_Click);
             // 
             // statusLabel
             // 
@@ -86,6 +57,40 @@
             this.statusLabel.TabIndex = 3;
             this.statusLabel.Text = "label1";
             this.statusLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.statusLabel.Click += new System.EventHandler(this.panel1_Click);
+            // 
+            // clientLabel
+            // 
+            this.clientLabel.AutoSize = true;
+            this.clientLabel.Location = new System.Drawing.Point(3, 26);
+            this.clientLabel.Name = "clientLabel";
+            this.clientLabel.Size = new System.Drawing.Size(35, 13);
+            this.clientLabel.TabIndex = 3;
+            this.clientLabel.Text = "label1";
+            this.clientLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.clientLabel.Click += new System.EventHandler(this.panel1_Click);
+            // 
+            // dateLabel
+            // 
+            this.dateLabel.AutoSize = true;
+            this.dateLabel.Location = new System.Drawing.Point(3, 13);
+            this.dateLabel.Name = "dateLabel";
+            this.dateLabel.Size = new System.Drawing.Size(35, 13);
+            this.dateLabel.TabIndex = 3;
+            this.dateLabel.Text = "label1";
+            this.dateLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.dateLabel.Click += new System.EventHandler(this.panel1_Click);
+            // 
+            // idLabel
+            // 
+            this.idLabel.AutoSize = true;
+            this.idLabel.Location = new System.Drawing.Point(3, 0);
+            this.idLabel.Name = "idLabel";
+            this.idLabel.Size = new System.Drawing.Size(35, 13);
+            this.idLabel.TabIndex = 3;
+            this.idLabel.Text = "label1";
+            this.idLabel.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.idLabel.Click += new System.EventHandler(this.panel1_Click);
             // 
             // OrderUserControl
             // 
@@ -97,6 +102,7 @@
             this.Margin = new System.Windows.Forms.Padding(20, 0, 20, 20);
             this.Name = "OrderUserControl";
             this.Size = new System.Drawing.Size(738, 88);
+            this.Click += new System.EventHandler(this.panel1_Click);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.ResumeLayout(false);

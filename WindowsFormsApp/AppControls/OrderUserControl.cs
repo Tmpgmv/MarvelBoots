@@ -1,5 +1,7 @@
 ﻿using MarvelBoots.AppConstants;
+using MarvelBoots.AppForms;
 using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -46,6 +48,17 @@ namespace MarvelBoots.AppControls
             dateLabel.Text = $"Дата: {_order.Date}";
             clientLabel.Text = $"Клиент: {_order.User}";
             statusLabel.Text = $"Статус: {_order.Status}";
+        }
+
+        private void panel1_Click(object sender, EventArgs e)
+        {
+            OrderListForm currentForm = (OrderListForm)this.Parent.Parent.Parent.Parent;
+
+            OrderDetailForm whereTo = new OrderDetailForm();
+            whereTo.EntityId = _order.IdOrder;
+
+
+            FormManager.NavigateTo(whereTo, currentForm);
         }
     }
 }
