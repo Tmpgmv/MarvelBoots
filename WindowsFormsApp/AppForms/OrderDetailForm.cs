@@ -100,5 +100,13 @@ namespace MarvelBoots.AppForms
             // STUD Переадресация.
             FormManager.NavigateTo(new ProductListForm(), this);
         }
+
+        private void editPictureBox_Click(object sender, EventArgs e)
+        {
+            OrderCreateUpdateForm whereTo = new OrderCreateUpdateForm();
+            whereTo.EntityId = _order.IdOrder;
+
+            FormManager.NavigateTo(whereTo, this);
+        }
     }
 }

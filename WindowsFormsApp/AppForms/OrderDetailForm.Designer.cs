@@ -125,6 +125,7 @@
             this.editPictureBox.TabIndex = 6;
             this.editPictureBox.TabStop = false;
             this.editPictureBox.Visible = false;
+            this.editPictureBox.Click += new System.EventHandler(this.editPictureBox_Click);
             // 
             // statusLabel
             // 
