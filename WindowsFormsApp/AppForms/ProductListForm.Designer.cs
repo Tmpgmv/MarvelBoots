@@ -78,6 +78,7 @@
             this.ordersButton.TabIndex = 3;
             this.ordersButton.Text = "Заказы";
             this.ordersButton.UseVisualStyleBackColor = false;
+            this.ordersButton.Click += new System.EventHandler(this.ordersButton_Click);
             // 
             // searchTextBox
             // 

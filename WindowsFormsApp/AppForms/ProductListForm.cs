@@ -1,5 +1,6 @@
 ﻿using MarvelBoots.AppControls;
 using MarvelBoots.AppModels;
+using MarvelBoots.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -97,6 +98,11 @@ namespace MarvelBoots.AppForms
         private void searchTextBox_TextChanged(object sender, EventArgs e)
         {
             RefreshList();
+        }
+
+        private void ordersButton_Click(object sender, EventArgs e)
+        {
+            FormManager.NavigateTo(new OrderListForm(), this);
         }
     }
 }
