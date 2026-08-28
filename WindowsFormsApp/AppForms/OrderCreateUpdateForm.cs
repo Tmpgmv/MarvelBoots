@@ -36,6 +36,28 @@ namespace MarvelBoots.AppForms
         {
             SetTitle();
             FillClientDataSource();
+            HandleNewOrExistingOrder();
+        }
+
+        private void HandleNewOrExistingOrder()
+        {
+            bool isNew = EntityId < 0;
+
+            if (isNew)
+            {
+                HideFieldsInNewOrder();
+            }
+            else
+            {
+            }
+        }
+
+        private void HideFieldsInNewOrder()
+        {
+            label2.Visible = false;
+            dateTimePicker.Visible = false;
+            statusComboBox.Visible = false;
+            label3.Visible = false;
         }
 
         private void FillClientDataSource()
