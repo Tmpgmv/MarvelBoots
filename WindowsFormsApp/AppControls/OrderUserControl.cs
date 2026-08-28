@@ -52,6 +52,21 @@ namespace MarvelBoots.AppControls
 
         private void panel1_Click(object sender, EventArgs e)
         {
+            if (UserSession.User.IsAdmin())
+            {
+                // STUD Подготовить возможность для администратора 
+                // наполнять заказ для конкретного пользователя,
+                // используя корзину.
+
+                // Открыл заказ на просмотр - получил этого пользователя в сессию корзины.
+
+                // Менеджеру это не требуется: 
+                // он может наполнять товарными позициями заказ,
+                // только который сам создал.                
+                UserSession.CartUser = _order.User;
+            }
+
+
             OrderListForm currentForm = (OrderListForm)this.Parent.Parent.Parent.Parent;
 
             OrderDetailForm whereTo = new OrderDetailForm();
