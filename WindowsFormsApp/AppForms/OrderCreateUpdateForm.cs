@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using WindowsFormsApp;
 
 namespace MarvelBoots.AppForms
 {
@@ -34,6 +35,12 @@ namespace MarvelBoots.AppForms
         private void OrderCreateUpdateForm_Load(object sender, EventArgs e)
         {
             SetTitle();
+            FillClientDataSource();
+        }
+
+        private void FillClientDataSource()
+        {
+            clientComboBox.DataSource = Program.context.User.Where(u => u.Role == "Авторизованный пользователь").OrderBy(u => u.LastName).ToList();
         }
     }
 }
